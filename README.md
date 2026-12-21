@@ -6,12 +6,13 @@
 
 Entry for the make.fun bounty
 [Funniest One-Line Excuse for Hitting Snooze](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
-($2 pool, top 8). Free entry.
+($2 pool, top 8). Free entry, rebuilt in a session that started
+after the competition opened.
 
 The sleepy person asks the alarm for five more minutes, but the
-negotiation is already lost: the pillow has screenshots of
-yesterday's begging. `main.py` (Python standard library only)
-writes that one excuse, 73 of at most 200 characters, to
+negotiation was lost yesterday: the pillow has screenshots of the
+begging. `main.py` (Python standard library only) checks the line
+is exactly 73 of at most 200 characters, then writes it to
 `/output/entry.txt`.
 
 ## Run it
